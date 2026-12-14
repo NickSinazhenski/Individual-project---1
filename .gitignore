@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+*.user
+accounts.txt
+transactions.txt
+*.tmp
+
+# Local build and editor files
+/bank
+*.o
+*.obj
+*.exe
+*.pdb
+.DS_Store
+.vscode/
